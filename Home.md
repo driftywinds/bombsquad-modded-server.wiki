@@ -1,4 +1,4 @@
-# This server is a modified version of the default 1.6.4 server build available at [https://files.ballistica.net/bombsquad/builds/](https://files.ballistica.net/bombsquad/builds/)
+# Documentation
 
 ## Where to edit what
 
