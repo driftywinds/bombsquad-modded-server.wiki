@@ -4,14 +4,14 @@
 
 ### 1. Messages and bottom left watermark
 
-These can be changed in the file `\dist\ba_root\mods\setting.json`
+These can be changed in the file `/dist/ba_root/mods/setting.json`
 
 ### 2. Bottom right watermark
 
-This can be changed in `\dist\ba_data\python\ba\_map.py`
+This can be changed in `/dist/ba_data/python/ba/_map.py`
 
 ### 3. Rankings and other stats
 
-All information about any player ever joining the server is stored at `\dist\ba_root\mods\stats\stats.json`
+All information about any player ever joining the server is stored at `/dist/ba_root/mods/stats/stats.json`
 
 **ALL CHANGES NEES A SERVER RESTART**
