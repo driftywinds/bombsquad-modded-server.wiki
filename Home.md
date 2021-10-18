@@ -1,1 +1,1 @@
-Welcome to the bombsquad-modded-server wiki!
+Check sidebar for index
